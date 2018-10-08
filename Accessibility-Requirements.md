@@ -1,8 +1,9 @@
 ## Requirements: User Accessibility
 
-****Assistave technology for earth-covers web page:****
+****Assistive technology for earth-covers web page:****
+Deploy a site with the accessibility standards built in so all users can easily access read and enjoy all literature.
 *  Apply screen readers
-* Alternitive text added to videos and images
+* Alternative text added to videos and images
 * Transcript for Audio 
 * Make sure site has appropriate color contrast
 
@@ -10,4 +11,4 @@
 
 ![Effective Text](http://li129-107.members.linode.com/images/content/accessibility/color_contrast_02.jpg)
  
-* Proper usabilty design with larger text on Poems, usabilty text on cell phones
+* Proper usability design with larger text on Poems, usability text on cell phones
