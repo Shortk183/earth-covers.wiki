@@ -2,17 +2,18 @@
 
 **Estimated Size**: size (Unknown at this time)
 
-**Acceptance Criteria**:Ensure that , 
+**Acceptance Criteria**:Ensure that , all poetry as authors and working links
 
-* I can access and view a catalog of poems from selected writers  .
+* User can access and view a catalog of poems from selected writers  
+* User can navigate without errors when clicking on links
 
-**Story Two**: As a user/blogger .
+**Story Two**: As a user/blogger I want to add comments and ideas .
 
 **Estimated Size**: size (Unknown at this time)
 
-**Acceptance Criteria**:
+**Acceptance Criteria**:Ensure user is able to, 
 
-* List of acceptance criteria.
+* Add comments to individual poems
 
 **Story Three**: As a reader ,  .
 
