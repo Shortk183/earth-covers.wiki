@@ -1,4 +1,4 @@
-**Story One**: As an reader , I want to have links from the poets name to other poems they have written .
+**Story One**: As an reader , I want to have links available from the poets listed name to other poems they have written .
 
 **Estimated Size**: size (Unknown at this time)
 
