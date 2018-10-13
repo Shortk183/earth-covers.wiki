@@ -22,7 +22,7 @@
 
 * List of acceptance criteria.
 
-**Story Four**: As an reader ,  .
+**Story Four**: As a Content Owner, I want to be able to create updates of new poems so that I can provide current literature to customers.
 
 **Estimated Size**: size (Unknown at this time)
 
