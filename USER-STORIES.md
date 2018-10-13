@@ -1,10 +1,10 @@
-**Story One**: As an reader , I want to have links available from the poets listed name to other poems they have written .
+**Story One**: As an reader , I want to have links available from the poets Titled name to other poems they have written .
 
 **Estimated Size**: size (Unknown at this time)
 
 **Acceptance Criteria**:Ensure that , 
 
-* Access and view a catalog of poems from selected writer  .
+* I can access and view a catalog of poems from selected writers  .
 
 **Story Two**: As a user/blogger .
 
@@ -14,7 +14,7 @@
 
 * List of acceptance criteria.
 
-**Story Three**: As an reader ,  .
+**Story Three**: As a reader ,  .
 
 **Estimated Size**: size (Unknown at this time)
 
