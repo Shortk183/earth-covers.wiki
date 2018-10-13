@@ -2,9 +2,9 @@
 
 **Estimated Size**: size (Unknown at this time)
 
-**Acceptance Criteria**:User can navigate to a publicly available URL to view poets homepage.
+**Acceptance Criteria**:Ensure that , 
 
-* List of acceptance criteria.
+* Access and view a catalog of poems from selected writer  .
 
 **Story Two**: As a user/blogger .
 
@@ -26,6 +26,10 @@
 
 **Estimated Size**: size (Unknown at this time)
 
-**Acceptance Criteria**:
+**Acceptance Criteria**:Ensure the Content Owner is able to, 
 
-* List of acceptance criteria.
+* log in to the content management system
+* create a page of content
+* edit / update an existing page of content
+* edit / update an existing page of content
+* assign content page to Editor for review of changes
