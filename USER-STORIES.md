@@ -1,8 +1,8 @@
-**Story One**: As a user/reader , I want to have links available from the poets Titled name to other poems they have written .
+**Story One**: As a user/reader , I want to have a URL link available that directs user to other poems the author has written .
 
 **Estimated Size**: size (Unknown at this time)
 
-**Acceptance Criteria**:Ensure that , all poetry as authors and working links
+**Acceptance Criteria**:Ensure that , all poetry has authors and working links
 
 * User can access and view a catalog of poems from selected writers  
 * User can navigate without errors when clicking on links
@@ -15,13 +15,16 @@
 
 * Add comments to individual poems
 
-**Story Three**: As a reader ,  .
+**Story Three**::As an Editor/Publisher, I want to review content before it is published so that I can assure it is optimized with correct grammar and tone.
 
 **Estimated Size**: size (Unknown at this time)
 
-**Acceptance Criteria**:
+**Acceptance Criteria**: Ensure Publisher/Editor is able to, 
 
-* List of acceptance criteria.
+* log in to the content management system
+* view existing content page
+* edit / update page of content
+* schedule content publish 
 
 **Story Four**: As a Content Owner, I want to be able to create updates of new poems so that I can provide current literature to customers.
 
